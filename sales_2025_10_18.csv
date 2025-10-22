@@ -1,0 +1,6 @@
+OrderID,OrderDate,CustomerName,Product,Quantity,UnitPrice,TotalAmount
+1001,2025-10-18,Customer_1,Shampoo,2,150,300
+1002,2025-10-18,Customer_2,Conditioner,3,200,600
+1003,2025-10-18,Customer_3,Soap,1,50,50
+1004,2025-10-18,Customer_4,Lotion,4,300,1200
+1005,2025-10-18,Customer_5,FaceWash,2,180,360
